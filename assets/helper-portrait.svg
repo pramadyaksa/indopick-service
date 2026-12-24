@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" fill="none">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EDE4D6"/>
+      <stop offset="100%" stop-color="#D9CBB6"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="1.5" fill="#1F4E3D" fill-opacity="0.1"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="750" fill="url(#pbg)"/>
+  <rect width="600" height="750" fill="url(#dots)"/>
+
+  <!-- Warm terracotta halo behind portrait -->
+  <circle cx="300" cy="295" r="195" fill="#E9D6C5"/>
+  <circle cx="300" cy="295" r="218" stroke="#1F4E3D" stroke-opacity="0.15" stroke-width="1.5" stroke-dasharray="6 8"/>
+
+  <!-- Botanical leaves framing bottom -->
+  <path d="M520 560 Q580 470 598 410 Q520 440 492 520 Z" fill="#2A614C" opacity="0.65"/>
+  <path d="M80 540 Q20 465 10 390 Q95 425 110 510 Z" fill="#2A614C" opacity="0.55"/>
+
+  <!-- Minimal editorial portrait silhouette -->
+  <g transform="translate(0, 30)">
+    <!-- Shoulders / crisp linen overshirt -->
+    <path d="M108 620 C112 490, 178 430, 300 430 C422 430, 488 490, 492 620 L492 730 L108 730 Z" fill="#1F4E3D"/>
+    <!-- Inner white tee collar -->
+    <path d="M242 432 Q300 474 358 432 L340 500 Q300 520 260 500 Z" fill="#FAF8F4"/>
+    <!-- Neck -->
+    <rect x="266" y="366" width="68" height="82" rx="30" fill="#B98762"/>
+    <!-- Head -->
+    <ellipse cx="300" cy="285" rx="84" ry="102" fill="#C99670"/>
+    <!-- Ears -->
+    <ellipse cx="215" cy="292" rx="14" ry="22" fill="#B98762"/>
+    <ellipse cx="385" cy="292" rx="14" ry="22" fill="#B98762"/>
+    <!-- Hair -->
+    <path d="M214 275 C210 190, 248 158, 306 160 C362 162, 392 198, 386 276 C374 235, 345 215, 300 218 C258 220, 232 238, 214 275 Z" fill="#231E1A"/>
+    <!-- Gentle eyes & smile -->
+    <ellipse cx="268" cy="286" rx="6" ry="7" fill="#231E1A"/>
+    <ellipse cx="332" cy="286" rx="6" ry="7" fill="#231E1A"/>
+    <path d="M254 268 Q268 260 282 267" stroke="#231E1A" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <path d="M318 267 Q332 260 346 268" stroke="#231E1A" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <path d="M274 330 Q300 352 326 330" stroke="#7E4B32" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+
+    <!-- Pocket accent pill -->
+    <rect x="352" y="510" width="76" height="58" rx="8" stroke="#FAF8F4" stroke-opacity="0.3" stroke-width="2" fill="none"/>
+    <circle cx="390" cy="536" r="10" fill="#B85D3B"/>
+  </g>
+
+  <!-- Subtle swap-photo badge -->
+  <rect x="178" y="64" width="244" height="32" rx="16" fill="#FAF8F4" opacity="0.88"/>
+  <text x="300" y="85" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1F4E3D">YOUR REAL PHOTO GOES HERE</text>
+</svg>
