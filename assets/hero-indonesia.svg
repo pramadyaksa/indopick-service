@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#F6EDE0"/>
+      <stop offset="52%" stop-color="#E7D8C2"/>
+      <stop offset="100%" stop-color="#D5C1A5"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E29A63"/>
+      <stop offset="100%" stop-color="#C86D44"/>
+    </linearGradient>
+    <linearGradient id="forest" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#295E4A"/>
+      <stop offset="100%" stop-color="#173A2D"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3E725E"/>
+      <stop offset="100%" stop-color="#1F4E3D"/>
+    </linearGradient>
+    <linearGradient id="boxGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E8C9A0"/>
+      <stop offset="100%" stop-color="#C99E6E"/>
+    </linearGradient>
+    <pattern id="batik" width="44" height="44" patternUnits="userSpaceOnUse">
+      <circle cx="22" cy="22" r="14" stroke="#1F4E3D" stroke-opacity="0.06" stroke-width="1.5" fill="none"/>
+      <circle cx="22" cy="22" r="4" fill="#B85D3B" fill-opacity="0.08"/>
+      <path d="M0 22H44M22 0V44" stroke="#1F4E3D" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas & subtle batik paper grain -->
+  <rect width="800" height="1000" fill="url(#sky)"/>
+  <rect width="800" height="1000" fill="url(#batik)"/>
+
+  <!-- Warm morning sun -->
+  <circle cx="560" cy="240" r="145" fill="url(#sun)" opacity="0.9"/>
+  <circle cx="560" cy="240" r="185" stroke="#C86D44" stroke-opacity="0.18" stroke-width="1.5" stroke-dasharray="6 8"/>
+
+  <!-- Soft editorial clouds -->
+  <path d="M120 215c26-26 68-28 96-4 18-12 45-10 60 6H92c8-6 18-4 28-2z" fill="#FAF8F4" opacity="0.72"/>
+  <path d="M470 320c20-20 55-22 76-4 16-9 38-8 50 6H450c6-5 13-3 20-2z" fill="#FAF8F4" opacity="0.55"/>
+
+  <!-- Distant volcano silhouette (Mount Bromo / Java feel) -->
+  <path d="M-20 590 Q140 430 280 420 Q340 416 400 470 Q510 385 620 405 Q710 420 820 540 L820 720 L-20 720 Z" fill="#C4B69F" opacity="0.55"/>
+  <!-- Mid-ground rolling green terraces -->
+  <path d="M-20 620 Q180 510 390 570 Q600 630 820 500 L820 1000 L-20 1000 Z" fill="url(#hill)" opacity="0.88"/>
+  <path d="M-20 695 Q240 595 490 675 Q680 735 820 640 L820 1000 L-20 1000 Z" fill="url(#forest)"/>
+
+  <!-- Terrace contour lines -->
+  <path d="M-20 730 Q240 640 490 715 Q680 770 820 685" stroke="#5E8F7B" stroke-opacity="0.35" stroke-width="2" fill="none"/>
+  <path d="M-20 775 Q260 690 500 760 Q690 815 820 735" stroke="#5E8F7B" stroke-opacity="0.25" stroke-width="2" fill="none"/>
+
+  <!-- Styled Indonesian Archipelago Map Overlay (upper center) -->
+  <g transform="translate(80, 140)" opacity="0.95">
+    <!-- Sumatra -->
+    <path d="M25 140 Q58 180 105 230 Q125 250 140 245 Q150 232 128 205 Q88 158 55 128 Q35 120 25 140Z" fill="#1F4E3D"/>
+    <!-- Java -->
+    <path d="M148 262 Q205 258 278 270 Q305 276 300 286 Q270 288 208 282 Q158 280 148 262Z" fill="#1F4E3D"/>
+    <!-- Bali & Lombok & Nusa Tenggara -->
+    <ellipse cx="322" cy="283" rx="14" ry="8" fill="#B85D3B"/>
+    <ellipse cx="352" cy="286" rx="12" ry="7" fill="#1F4E3D"/>
+    <path d="M376 286 Q418 284 452 292 Q458 298 446 301 Q412 297 376 293Z" fill="#1F4E3D"/>
+    <!-- Kalimantan -->
+    <path d="M205 145 Q245 120 295 135 Q318 158 308 198 Q282 222 238 220 Q206 206 196 176 Z" fill="#1F4E3D" opacity="0.88"/>
+    <!-- Sulawesi -->
+    <path d="M352 162 Q382 146 392 170 Q380 194 404 218 Q386 232 372 212 Q364 195 352 222 Q342 208 352 184Z" fill="#1F4E3D" opacity="0.88"/>
+    <!-- Maluku / Papua -->
+    <path d="M465 182 Q522 170 578 205 Q595 224 572 234 Q518 218 468 206 Z" fill="#1F4E3D" opacity="0.82"/>
+
+    <!-- Flight / Shipping Relay Arc from Jakarta to USA -->
+    <path d="M164 264 Q330 40 645 62" stroke="#FAF8F4" stroke-width="3" stroke-dasharray="8 8" fill="none" opacity="0.9"/>
+    <path d="M322 283 Q430 110 645 62" stroke="#B85D3B" stroke-width="2" stroke-dasharray="5 7" fill="none" opacity="0.85"/>
+
+    <!-- Jakarta pin -->
+    <circle cx="164" cy="264" r="10" fill="#FAF8F4"/>
+    <circle cx="164" cy="264" r="5" fill="#B85D3B"/>
+    <rect x="108" y="294" width="110" height="28" rx="14" fill="#FAF8F4"/>
+    <text x="163" y="313" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#1F4E3D">JKT · HUB</text>
+
+    <!-- Bali pin -->
+    <circle cx="322" cy="283" r="8" fill="#FAF8F4"/>
+    <circle cx="322" cy="283" r="4" fill="#B85D3B"/>
+    <rect x="292" y="302" width="60" height="24" rx="12" fill="#B85D3B"/>
+    <text x="322" y="318" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#FAF8F4">BALI</text>
+
+    <!-- US Destination pill -->
+    <rect x="572" y="32" width="108" height="34" rx="17" fill="#1C1B18"/>
+    <text x="626" y="54" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#FAF8F4">→ TO USA</text>
+  </g>
+
+  <!-- Foreground stylized export parcel + coffee pouch + woven fan -->
+  <g transform="translate(150, 520)">
+    <!-- Soft shadow -->
+    <ellipse cx="250" cy="288" rx="220" ry="26" fill="#0F261D" opacity="0.45"/>
+
+    <!-- Woven rattan bag silhouette behind box -->
+    <path d="M350 95 C350 38, 430 38, 430 95" stroke="#D9A875" stroke-width="10" stroke-linecap="round" fill="none"/>
+    <rect x="318" y="92" width="144" height="145" rx="22" fill="#D4A36E"/>
+    <path d="M318 128H462M318 164H462M318 200H462" stroke="#B68049" stroke-width="2" opacity="0.65"/>
+    <path d="M354 92V237M390 92V237M426 92V237" stroke="#B68049" stroke-width="2" opacity="0.45"/>
+
+    <!-- Artisan coffee bag on left -->
+    <path d="M40 120 L58 68 L162 68 L180 120 L176 250 L44 250 Z" fill="#F7F1E6"/>
+    <rect x="54" y="138" width="112" height="72" rx="8" fill="#1F4E3D"/>
+    <circle cx="110" cy="168" r="14" fill="#E29A63"/>
+    <rect x="74" y="192" width="72" height="5" rx="2.5" fill="#FAF8F4" opacity="0.85"/>
+    <rect x="86" y="201" width="48" height="4" rx="2" fill="#FAF8F4" opacity="0.55"/>
+
+    <!-- Main Kraft Shipping Box -->
+    <polygon points="150,150 355,150 390,115 185,115" fill="#EED2AD"/>
+    <rect x="150" y="150" width="205" height="132" rx="4" fill="url(#boxGrad)"/>
+    <polygon points="355,150 390,115 390,245 355,282" fill="#B58759"/>
+    <!-- Packing tape strip -->
+    <rect x="234" y="150" width="38" height="132" fill="#FAF8F4" opacity="0.48"/>
+    <polygon points="252,115 288,115 272,150 234,150" fill="#FAF8F4" opacity="0.55"/>
+    <!-- Shipping label -->
+    <rect x="168" y="176" width="84" height="56" rx="5" fill="#FAF8F4"/>
+    <rect x="176" y="185" width="46" height="5" rx="2" fill="#1F4E3D"/>
+    <rect x="176" y="195" width="60" height="4" rx="2" fill="#9E988C"/>
+    <rect x="176" y="204" width="38" height="4" rx="2" fill="#9E988C"/>
+    <!-- Tiny barcode -->
+    <path d="M176 216v10M181 216v10M184 216v10M189 216v10M194 216v10M197 216v10M203 216v10M208 216v10M213 216v10M219 216v10" stroke="#1C1B18" stroke-width="2"/>
+    <!-- Verified wax stamp -->
+    <circle cx="322" cy="242" r="24" fill="#B85D3B"/>
+    <circle cx="322" cy="242" r="18" stroke="#FAF8F4" stroke-width="1.5" stroke-dasharray="3 3" fill="none"/>
+    <path d="M313 242l6 6 12-12" stroke="#FAF8F4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+</svg>
