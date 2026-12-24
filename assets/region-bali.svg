@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="baliSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7EFE2"/>
+      <stop offset="65%" stop-color="#EBD9C1"/>
+      <stop offset="100%" stop-color="#DFC4A3"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#baliSky)"/>
+  <circle cx="215" cy="145" r="76" fill="#D98254" opacity="0.72"/>
+
+  <!-- Distant Mount Agung -->
+  <path d="M220 340 L430 140 L635 340 Z" fill="#6F8C7C" opacity="0.45"/>
+  <path d="M0 330 Q170 250 320 320 T640 310 L800 285 V500 H0 Z" fill="#3B6E59"/>
+
+  <!-- Rice terrace curves -->
+  <path d="M0 375 Q240 315 510 380 T800 345 V500 H0 Z" fill="#285946"/>
+  <path d="M0 422 Q260 365 540 425 T800 398 V500 H0 Z" fill="#1B4233"/>
+
+  <!-- Terracotta Bali Villa Pavilion & Split Gate -->
+  <g transform="translate(470, 215)">
+    <!-- Villa roof -->
+    <polygon points="10,70 120,10 230,70" fill="#B85D3B"/>
+    <polygon points="40,70 120,26 200,70" fill="#9E4B2E"/>
+    <rect x="34" y="70" width="172" height="92" fill="#F6EEE3"/>
+    <rect x="76" y="96" width="88" height="66" rx="4" fill="#1F4E3D"/>
+    <line x1="120" y1="96" x2="120" y2="162" stroke="#F6EEE3" stroke-width="3"/>
+    <!-- Hanging rattan lamps -->
+    <circle cx="58" cy="86" r="7" fill="#E2A15D"/>
+    <circle cx="182" cy="86" r="7" fill="#E2A15D"/>
+  </g>
+
+  <!-- Stylized Tropical Palm Leaves -->
+  <g stroke="#163A2D" stroke-width="8" stroke-linecap="round">
+    <path d="M70 500 Q90 320 140 210"/>
+  </g>
+  <g fill="#1F4E3D">
+    <path d="M140 210 Q80 155 16 185 Q78 210 140 210Z"/>
+    <path d="M140 210 Q185 135 258 158 Q202 195 140 210Z"/>
+    <path d="M140 210 Q75 110 105 58 Q145 128 140 210Z"/>
+    <path d="M140 210 Q210 215 262 260 Q198 242 140 210Z"/>
+  </g>
+
+  <rect x="42" y="34" width="144" height="32" rx="16" fill="#FAF8F4" opacity="0.92"/>
+  <text x="114" y="55" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#B85D3B">BALI · UBUD</text>
+</svg>
