@@ -1,0 +1,921 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IndoPick Service — Your Trusted Person on the Ground in Indonesia</title>
+  <meta name="description" content="Hire a reliable local in Indonesia to shop Tokopedia &amp; Shopee, visit villas or suppliers, film live video walk-throughs, handle errands, and ship safely to the USA. Pay transparently in USD." />
+  <meta property="og:title" content="IndoPick Service — Personal Shopper &amp; Local Concierge in Indonesia" />
+  <meta property="og:description" content="Need something bought, inspected, or handled anywhere in Indonesia? Get real-time photo/video proof and transparent USD pricing." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231F4E3D'/%3E%3Crect x='8' y='9' width='3.2' height='14' rx='1' fill='%23FAF8F4'/%3E%3Cpath d='M14 9h5.2a4.4 4.4 0 0 1 0 8.8H17.2V23H14V9zm3.2 5.8h1.8a1.4 1.4 0 1 0 0-2.8h-1.8v2.8z' fill='%23FAF8F4'/%3E%3Ccircle cx='23.5' cy='21.5' r='2.5' fill='%23B85D3B'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Announcement / Trust Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-status">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span data-i18n="topbar.status">Accepting US client requests for Jakarta, Bali, Bandung &amp; nationwide</span>
+      </div>
+      <div class="top-bar-meta">
+        <span id="live-id-time">Loading WIB time…</span>
+        <span class="divider-dot" aria-hidden="true">·</span>
+        <span id="rate-display">1 USD ≈ Rp 18,532</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="IndoPick Service Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="8" fill="#1F4E3D"/>
+            <rect x="8" y="9" width="3.2" height="14" rx="1" fill="#FAF8F4"/>
+            <path d="M14 9H19.2C21.6 9 23.6 10.95 23.6 13.4C23.6 15.85 21.6 17.8 19.2 17.8H17.2V23H14V9ZM17.2 14.9H19C19.8 14.9 20.4 14.25 20.4 13.4C20.4 12.55 19.8 11.9 19 11.9H17.2V14.9Z" fill="#FAF8F4"/>
+            <circle cx="23.5" cy="21.5" r="2.5" fill="#B85D3B"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">IndoPick Service</span>
+          <span class="brand-sub" data-i18n="brand.sub">Indonesia → USA</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#estimator" data-i18n="nav.estimator">Cost Estimator</a>
+        <a href="#coverage" data-i18n="nav.coverage">Coverage</a>
+        <a href="#how-it-works" data-i18n="nav.how">How It Works</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn is-active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="id">ID</button>
+        </div>
+        <button type="button" class="icon-pill-btn" id="open-tickets-btn" aria-label="View saved requests" title="Saved Requests">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 12h6M9 16h4"/></svg>
+          <span class="ticket-count" id="ticket-count" hidden>0</span>
+        </button>
+        <button type="button" class="btn btn-primary btn-sm" data-open-request="General Request">
+          <span data-i18n="nav.cta">Start a Request</span>
+        </button>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <a href="#services" data-i18n="nav.services">Services</a>
+      <a href="#estimator" data-i18n="nav.estimator">Cost Estimator</a>
+      <a href="#coverage" data-i18n="nav.coverage">Coverage</a>
+      <a href="#how-it-works" data-i18n="nav.how">How It Works</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      <button type="button" class="btn btn-primary btn-block" data-open-request="General Request" data-i18n="nav.cta">Start a Request</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow-pill">
+            <span class="eyebrow-flag" aria-hidden="true">🇮🇩 → 🇺🇸</span>
+            <span data-i18n="hero.eyebrow">Personal Shopper &amp; Local Fixer · Paid in USD</span>
+          </div>
+
+          <h1 class="hero-title" data-i18n="hero.title">
+            Your trusted person <em>on the ground</em> in Indonesia.
+          </h1>
+
+          <p class="hero-lead" data-i18n="hero.lead">
+            Want to buy from Indonesian stores that don't accept US cards? Need someone to walk through a Bali villa, check a local supplier, or run an errand in Jakarta? Send the task, get live photo &amp; video proof, and pay simply in US dollars.
+          </p>
+
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary btn-lg" data-open-request="Personal Shopping &amp; Proxy">
+              <span data-i18n="hero.ctaPrimary">Book a Local Request</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </button>
+            <a href="#estimator" class="btn btn-secondary btn-lg">
+              <span data-i18n="hero.ctaSecondary">Estimate Cost in USD</span>
+            </a>
+          </div>
+
+          <div class="hero-trust-row">
+            <div class="trust-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              <span data-i18n="hero.trust1">Live video &amp; receipt proof</span>
+            </div>
+            <div class="trust-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+              <span data-i18n="hero.trust2">Wise, PayPal &amp; US cards</span>
+            </div>
+            <div class="trust-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <span data-i18n="hero.trust3">Replies within 2 hours</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-photo-frame">
+            <img src="assets/hero-indonesia.svg" alt="Local Indonesian personal shopper inspecting artisan ceramics and wrapped packages at a sunlit market" loading="eager" />
+            <div class="hero-photo-overlay-top">
+              <span class="live-badge">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                <span data-i18n="hero.cardLive">On location · Jakarta &amp; Bali</span>
+              </span>
+            </div>
+            <div class="hero-floating-card">
+              <div class="floating-card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+              </div>
+              <div>
+                <div class="floating-card-title" data-i18n="hero.floatTitle">Transparent flat fees</div>
+                <div class="floating-card-sub" data-i18n="hero.floatSub">From $25 / order · Zero hidden markups</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Use-Case Strip -->
+    <section class="usecase-strip" aria-label="Common client requests">
+      <div class="strip-track">
+        <div class="strip-group">
+          <span class="strip-pill" data-i18n="strip.1">Tokopedia &amp; Shopee proxy buying</span>
+          <span class="strip-dot">•</span>
+          <span class="strip-pill" data-i18n="strip.2">Bali villa &amp; property walk-throughs</span>
+          <span class="strip-dot">•</span>
+          <span class="strip-pill" data-i18n="strip.3">Hand-drawn batik &amp; artisan sourcing</span>
+          <span class="strip-dot">•</span>
+          <span class="strip-pill" data-i18n="strip.4">Specialty Indonesian coffee &amp; spices</span>
+          <span class="strip-dot">•</span>
+          <span class="strip-pill" data-i18n="strip.5">Factory &amp; supplier verification</span>
+          <span class="strip-dot">•</span>
+          <span class="strip-pill" data-i18n="strip.6">Local errands &amp; gift deliveries</span>
+          <span class="strip-dot">•</span>
+        </div>
+        <div class="strip-group" aria-hidden="true">
+          <span class="strip-pill" data-i18n="strip.1">Tokopedia &amp; Shopee proxy buying</span>
+          <span class="strip-dot">•</span>
+          <span class="strip-pill" data-i18n="strip.2">Bali villa &amp; property walk-throughs</span>
+          <span class="strip-dot">•</span>
+          <span class="strip-pill" data-i18n="strip.3">Hand-drawn batik &amp; artisan sourcing</span>
+          <span class="strip-dot">•</span>
+          <span class="strip-pill" data-i18n="strip.4">Specialty Indonesian coffee &amp; spices</span>
+          <span class="strip-dot">•</span>
+          <span class="strip-pill" data-i18n="strip.5">Factory &amp; supplier verification</span>
+          <span class="strip-dot">•</span>
+          <span class="strip-pill" data-i18n="strip.6">Local errands &amp; gift deliveries</span>
+          <span class="strip-dot">•</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker" data-i18n="services.kicker">What I Can Do For You</span>
+            <h2 class="section-title" data-i18n="services.title">Simple services, clear USD rates.</h2>
+          </div>
+          <p class="section-desc" data-i18n="services.desc">
+            Every task includes real-time WhatsApp updates, original store receipts in Rupiah, and photo or video proof before anything ships or closes.
+          </p>
+        </div>
+
+        <div class="services-feature-banner">
+          <div class="feature-banner-img">
+            <img src="assets/service-shopping.svg" alt="Indonesian coffee beans, folded batik fabric, ceramic mug, and rattan basket next to a kraft export shipping box" loading="lazy" />
+          </div>
+          <div class="feature-banner-copy">
+            <span class="tag-clay" data-i18n="services.popularTag">Most Popular for US Clients</span>
+            <h3 data-i18n="services.bannerTitle">Shop Indonesian marketplaces like a local.</h3>
+            <p data-i18n="services.bannerBody">
+              Tokopedia, Shopee, Blibli, Instagram boutiques, and local artisans rarely accept US credit cards or ship directly to America. Send me the link — I verify the seller, pay in Rupiah, inspect the item on video, repack it safely, and ship via DHL Express or FedEx to your doorstep.
+            </p>
+            <div class="feature-banner-actions">
+              <button type="button" class="btn btn-primary" data-open-request="Personal Shopping &amp; Proxy" data-i18n="services.bannerCta">Send a Shopping Link</button>
+              <a href="#estimator" class="link-arrow" data-i18n="services.bannerCalc">Calculate shipping &amp; fee →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 1 -->
+          <article class="service-card" data-service="Personal Shopping &amp; Proxy">
+            <div class="service-card-top">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              </span>
+              <span class="service-price"><strong>$25</strong> <span data-i18n="price.flatOrder">/ order</span></span>
+            </div>
+            <h3 data-i18n="srv1.title">Personal Shopping &amp; Proxy</h3>
+            <p data-i18n="srv1.desc">Purchase anything from Tokopedia, Shopee, malls, or local boutiques using Indonesian payment methods, then inspect and forward to the US.</p>
+            <ul class="service-bullets">
+              <li data-i18n="srv1.b1">Original Rupiah receipt photo</li>
+              <li data-i18n="srv1.b2">Seller verification &amp; haggling when possible</li>
+              <li data-i18n="srv1.b3">Orders over $250 billed at 10% flat</li>
+            </ul>
+            <button type="button" class="service-link-btn" data-open-request="Personal Shopping &amp; Proxy" data-i18n="srv.book">Request this service →</button>
+          </article>
+
+          <!-- Service 2 -->
+          <article class="service-card" data-service="Live Video Market Tour">
+            <div class="service-card-top">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+              </span>
+              <span class="service-price"><strong>$45</strong> <span data-i18n="price.perHour">/ hour</span></span>
+            </div>
+            <h3 data-i18n="srv2.title">Live Video Shopping Tour</h3>
+            <p data-i18n="srv2.desc">Join me on WhatsApp Video or Zoom as I walk through Grand Indonesia, Pasar Baru, Tanah Abang, or Ubud markets and pick items in real time.</p>
+            <ul class="service-bullets">
+              <li data-i18n="srv2.b1">Real-time translation &amp; negotiation</li>
+              <li data-i18n="srv2.b2">Close-up fabric, sizing &amp; quality checks</li>
+              <li data-i18n="srv2.b3">Buy on the spot and ship together</li>
+            </ul>
+            <button type="button" class="service-link-btn" data-open-request="Live Video Market Tour" data-i18n="srv.book">Request this service →</button>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="service-card" data-service="On-Site Visit &amp; Inspection">
+            <div class="service-card-top">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <span class="service-price"><strong>$55</strong> <span data-i18n="price.perVisit">/ visit</span></span>
+            </div>
+            <h3 data-i18n="srv3.title">On-Site Visit &amp; Inspection</h3>
+            <p data-i18n="srv3.desc">Check out a villa before signing a lease, verify a supplier or factory, scout wedding venues, or inspect land and neighborhoods before you fly.</p>
+            <ul class="service-bullets">
+              <li data-i18n="srv3.b1">Unedited HD photos &amp; walk-through video</li>
+              <li data-i18n="srv3.b2">Honest neighborhood, noise &amp; Wi-Fi check</li>
+              <li data-i18n="srv3.b3">Written English summary report</li>
+            </ul>
+            <button type="button" class="service-link-btn" data-open-request="On-Site Visit &amp; Inspection" data-i18n="srv.book">Request this service →</button>
+          </article>
+
+          <!-- Service 4 -->
+          <article class="service-card" data-service="Local Errands &amp; Gifts">
+            <div class="service-card-top">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
+              </span>
+              <span class="service-price"><strong>$35</strong> <span data-i18n="price.perTask">/ task</span></span>
+            </div>
+            <h3 data-i18n="srv4.title">Custom Errands &amp; Gift Delivery</h3>
+            <p data-i18n="srv4.desc">Hand-deliver flowers or gifts to family, pick up left-behind luggage or documents, queue at offices, or handle local phone calls in Bahasa.</p>
+            <ul class="service-bullets">
+              <li data-i18n="srv4.b1">Same-day option in Greater Jakarta</li>
+              <li data-i18n="srv4.b2">Custom handwritten greeting cards</li>
+              <li data-i18n="srv4.b3">Drop-off confirmation photo</li>
+            </ul>
+            <button type="button" class="service-link-btn" data-open-request="Local Errands &amp; Gifts" data-i18n="srv.book">Request this service →</button>
+          </article>
+
+          <!-- Service 5 -->
+          <article class="service-card" data-service="Consolidation &amp; US Shipping">
+            <div class="service-card-top">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+              </span>
+              <span class="service-price"><strong>$20</strong> <span data-i18n="price.perBox">/ box</span></span>
+            </div>
+            <h3 data-i18n="srv5.title">Consolidation &amp; US Shipping</h3>
+            <p data-i18n="srv5.desc">Send multiple Indonesian orders to my Jakarta address. I hold them free for 14 days, pack into one sturdy box, prepare customs forms, and ship tracked.</p>
+            <ul class="service-bullets">
+              <li data-i18n="srv5.b1">DHL Express (4–6 days) &amp; Pos EMS options</li>
+              <li data-i18n="srv5.b2">Extra bubble wrap for fragile crafts</li>
+              <li data-i18n="srv5.b3">Pass-through carrier rates, zero markup</li>
+            </ul>
+            <button type="button" class="service-link-btn" data-open-request="Consolidation &amp; US Shipping" data-i18n="srv.book">Request this service →</button>
+          </article>
+
+          <!-- Service 6 -->
+          <article class="service-card" data-service="Full-Day Field Assignment">
+            <div class="service-card-top">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+              </span>
+              <span class="service-price"><strong>$160</strong> <span data-i18n="price.perDay">/ day</span></span>
+            </div>
+            <h3 data-i18n="srv6.title">Full-Day Field Assignment</h3>
+            <p data-i18n="srv6.desc">Need dedicated boots on the ground for sourcing wholesale goods in Bandung, filming a documentary location, or travelling to another island?</p>
+            <ul class="service-bullets">
+              <li data-i18n="srv6.b1">Up to 8 hours dedicated representation</li>
+              <li data-i18n="srv6.b2">All islands covered (travel at actual cost)</li>
+              <li data-i18n="srv6.b3">Structured debrief &amp; contact sheet</li>
+            </ul>
+            <button type="button" class="service-link-btn" data-open-request="Full-Day Field Assignment" data-i18n="srv.book">Request this service →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive USD Cost Estimator -->
+    <section class="section section-sand" id="estimator">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker" data-i18n="calc.kicker">Instant Estimate</span>
+            <h2 class="section-title" data-i18n="calc.title">Know your total in USD before you commit.</h2>
+          </div>
+          <p class="section-desc" data-i18n="calc.desc">
+            Convert Indonesian Rupiah prices into USD, estimate international shipping to the United States, or price a custom visit across Indonesia.
+          </p>
+        </div>
+
+        <div class="calc-card">
+          <div class="calc-tabs" role="tablist" aria-label="Estimator mode">
+            <button type="button" class="calc-tab is-active" role="tab" aria-selected="true" data-calc-tab="shopping" data-i18n="calc.tabShop">
+              Shopping Proxy (IDR → USD)
+            </button>
+            <button type="button" class="calc-tab" role="tab" aria-selected="false" data-calc-tab="visit" data-i18n="calc.tabVisit">
+              City Visit &amp; Errand
+            </button>
+          </div>
+
+          <div class="calc-body">
+            <!-- Shopping Estimator Panel -->
+            <div class="calc-inputs" id="panel-shopping">
+              <div class="field-group">
+                <label for="idr-amount" data-i18n="calc.idrLabel">Total item price in Indonesian Rupiah (Rp)</label>
+                <div class="input-with-prefix">
+                  <span class="prefix">Rp</span>
+                  <input type="number" id="idr-amount" min="10000" step="50000" value="850000" inputmode="numeric" />
+                </div>
+                <div class="preset-chips">
+                  <button type="button" class="chip" data-idr="250000">Rp 250k · Coffee</button>
+                  <button type="button" class="chip is-active" data-idr="850000">Rp 850k · Batik</button>
+                  <button type="button" class="chip" data-idr="2500000">Rp 2.5M · Leather Bag</button>
+                  <button type="button" class="chip" data-idr="5000000">Rp 5M · Bulk Order</button>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label for="ship-weight" data-i18n="calc.weightLabel">Estimated US shipping weight &amp; method</label>
+                <select id="ship-weight">
+                  <option value="28" data-label="Pos EMS Economy · up to 0.5 kg">Up to 0.5 kg — Pos Indonesia EMS (~$28 · 8–14 days)</option>
+                  <option value="44" selected data-label="DHL Express · up to 1 kg">Up to 1 kg — DHL Express (~$44 · 4–6 days)</option>
+                  <option value="64" data-label="DHL Express · up to 2 kg">Up to 2 kg — DHL Express (~$64 · 4–6 days)</option>
+                  <option value="112" data-label="DHL Express · up to 5 kg">Up to 5 kg — DHL Express (~$112 · 4–6 days)</option>
+                  <option value="0" data-label="No shipping needed (local drop-off)">No US shipping (local delivery in Indonesia · $0)</option>
+                </select>
+              </div>
+
+              <div class="checkbox-stack">
+                <label class="check-row">
+                  <input type="checkbox" id="opt-consolidate" />
+                  <span>
+                    <strong data-i18n="calc.optConsolidate">Consolidate multiple orders &amp; fragile wrap</strong>
+                    <small data-i18n="calc.optConsolidateSub">Combine 2–5 local parcels into one protected box (+$20)</small>
+                  </span>
+                </label>
+                <label class="check-row">
+                  <input type="checkbox" id="opt-video-shop" />
+                  <span>
+                    <strong data-i18n="calc.optVideoShop">Add 30-min live video inspection call</strong>
+                    <small data-i18n="calc.optVideoShopSub">Check items with me live on WhatsApp / Zoom (+$22)</small>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Visit Estimator Panel -->
+            <div class="calc-inputs" id="panel-visit" hidden>
+              <div class="field-group">
+                <label for="visit-region" data-i18n="calc.regionLabel">Which region in Indonesia?</label>
+                <select id="visit-region">
+                  <option value="0" data-name="Jakarta &amp; Jabodetabek">Jakarta &amp; Jabodetabek (Base Hub · $0 travel)</option>
+                  <option value="25" data-name="Bandung / West Java">Bandung &amp; West Java (+$25 round-trip transport)</option>
+                  <option value="75" data-name="Bali (Ubud, Canggu, Seminyak)">Bali — Ubud / Canggu / Seminyak (+$75 local partner / travel)</option>
+                  <option value="60" data-name="Yogyakarta / Central Java">Yogyakarta &amp; Central Java (+$60 travel)</option>
+                  <option value="85" data-name="Surabaya / East Java">Surabaya &amp; East Java (+$85 travel)</option>
+                  <option value="140" data-name="Other Island (Lombok, Sumatra, Sulawesi, etc.)">Other Island — Lombok, Sumatra, Makassar (+$140 est. flight/travel)</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label for="visit-duration" data-i18n="calc.durationLabel">Time on location</label>
+                <select id="visit-duration">
+                  <option value="55" data-name="Quick Visit (up to 1.5 hrs)">Quick Visit &amp; Inspection (up to 1.5 hrs — $55)</option>
+                  <option value="95" data-name="Half-Day Assignment (4 hrs)">Half-Day On-Site Assignment (4 hrs — $95)</option>
+                  <option value="160" data-name="Full-Day Field Assignment (8 hrs)">Full-Day Field Assignment (8 hrs — $160)</option>
+                </select>
+              </div>
+
+              <div class="checkbox-stack">
+                <label class="check-row">
+                  <input type="checkbox" id="opt-live-call" checked />
+                  <span>
+                    <strong data-i18n="calc.optLiveCall">Live WhatsApp / Zoom walk-through</strong>
+                    <small data-i18n="calc.optLiveCallSub">Included free during your scheduled visit ($0)</small>
+                  </span>
+                </label>
+                <label class="check-row">
+                  <input type="checkbox" id="opt-report" />
+                  <span>
+                    <strong data-i18n="calc.optReport">Detailed 4K photo set + written PDF report</strong>
+                    <small data-i18n="calc.optReportSub">Measurements, pricing notes, pros/cons &amp; Google Maps pins (+$30)</small>
+                  </span>
+                </label>
+                <label class="check-row">
+                  <input type="checkbox" id="opt-rush" />
+                  <span>
+                    <strong data-i18n="calc.optRush">Same-day / 24-hour rush dispatch</strong>
+                    <small data-i18n="calc.optRushSub">Priority scheduling where available (+$35)</small>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Output Summary Column -->
+            <aside class="calc-summary" aria-live="polite">
+              <div class="summary-header">
+                <span class="summary-kicker" data-i18n="calc.summaryTitle">Estimated USD Breakdown</span>
+                <span class="summary-note" data-i18n="calc.summaryNote">No payment due now</span>
+              </div>
+
+              <div class="summary-lines" id="summary-lines">
+                <!-- Populated dynamically by app.js -->
+              </div>
+
+              <div class="summary-total">
+                <span data-i18n="calc.totalLabel">Estimated Total</span>
+                <strong id="summary-total-usd">$114.87</strong>
+              </div>
+
+              <p class="summary-disclaimer" data-i18n="calc.disclaimer">
+                US imports under $800 often qualify for simplified customs handling, though duties depend on current US CBP rules and item category. Exact shipping &amp; exchange rate confirmed before payment.
+              </p>
+
+              <button type="button" class="btn btn-primary btn-block" id="use-estimate-btn">
+                <span data-i18n="calc.useEstimate">Send This Estimate as a Request</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </button>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Coverage Section -->
+    <section class="section" id="coverage">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker" data-i18n="cov.kicker">Across the Archipelago</span>
+            <h2 class="section-title" data-i18n="cov.title">Where in Indonesia do you need eyes &amp; hands?</h2>
+          </div>
+          <p class="section-desc" data-i18n="cov.desc">
+            Based in Jakarta with fast rail, road, and domestic flight access across Java, Bali, and outer islands.
+          </p>
+        </div>
+
+        <div class="region-grid-top">
+          <article class="region-photo-card">
+            <img src="assets/region-jakarta.svg" alt="Sunlit South Jakarta boutique café street with city skyline softly visible behind trees" loading="lazy" />
+            <div class="region-photo-body">
+              <div class="region-meta">
+                <span class="region-badge" data-i18n="cov.jktBadge">Base Hub · $0 Travel Fee</span>
+                <span class="region-eta" data-i18n="cov.jktEta">Same-day dispatch</span>
+              </div>
+              <h3 data-i18n="cov.jktTitle">Greater Jakarta (Jabodetabek)</h3>
+              <p data-i18n="cov.jktDesc">Malls, Tanah Abang wholesale, Pasar Baru, embassies, export hubs, local pickup &amp; gift deliveries.</p>
+              <button type="button" class="text-btn" data-open-request="On-Site Visit &amp; Inspection" data-city="Jakarta &amp; Jabodetabek" data-i18n="cov.inquire">Book in Jakarta →</button>
+            </div>
+          </article>
+
+          <article class="region-photo-card">
+            <img src="assets/region-bali.svg" alt="Sunlit artisan villa walkway and craft courtyard in Ubud, Bali with hanging rattan lamps" loading="lazy" />
+            <div class="region-photo-body">
+              <div class="region-meta">
+                <span class="region-badge" data-i18n="cov.baliBadge">Popular · Villas &amp; Crafts</span>
+                <span class="region-eta" data-i18n="cov.baliEta">24–48 hr notice</span>
+              </div>
+              <h3 data-i18n="cov.baliTitle">Bali (Ubud, Canggu, Seminyak, Uluwatu)</h3>
+              <p data-i18n="cov.baliDesc">Villa lease walk-throughs, artisan rattan &amp; ceramic sourcing, jewelry workshops, and retreat scouting.</p>
+              <button type="button" class="text-btn" data-open-request="On-Site Visit &amp; Inspection" data-city="Bali (Ubud / Canggu / Seminyak)" data-i18n="cov.inquireBali">Book in Bali →</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="region-grid-mini">
+          <button type="button" class="region-mini-card" data-open-request="Full-Day Field Assignment" data-city="Bandung &amp; West Java">
+            <span class="mini-title">Bandung &amp; West Java</span>
+            <span class="mini-desc" data-i18n="cov.bdgDesc">Apparel factories, denim, specialty coffee, leather craft.</span>
+            <span class="mini-tag" data-i18n="cov.bdgTag">+$25 travel · 3 hr rail</span>
+          </button>
+          <button type="button" class="region-mini-card" data-open-request="On-Site Visit &amp; Inspection" data-city="Yogyakarta &amp; Central Java">
+            <span class="mini-title">Yogyakarta &amp; Central Java</span>
+            <span class="mini-desc" data-i18n="cov.yogDesc">Hand-drawn batik, silverwork, teak furniture, campus errands.</span>
+            <span class="mini-tag" data-i18n="cov.yogTag">+$60 travel · Java hub</span>
+          </button>
+          <button type="button" class="region-mini-card" data-open-request="On-Site Visit &amp; Inspection" data-city="Surabaya &amp; East Java">
+            <span class="mini-title">Surabaya &amp; East Java</span>
+            <span class="mini-desc" data-i18n="cov.subDesc">Industrial suppliers, port checks, antiques, Bromo region.</span>
+            <span class="mini-tag" data-i18n="cov.subTag">+$85 travel · Port access</span>
+          </button>
+          <button type="button" class="region-mini-card" data-open-request="Full-Day Field Assignment" data-city="Lombok / Sumatra / Other Island">
+            <span class="mini-title" data-i18n="cov.otherTitle">Anywhere Else in Indonesia</span>
+            <span class="mini-desc" data-i18n="cov.otherDesc">Lombok, Medan, Makassar, Labuan Bajo, Kalimantan — custom flight quote.</span>
+            <span class="mini-tag" data-i18n="cov.otherTag">Custom quote · 17,000+ islands</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section section-dark" id="how-it-works">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker kicker-light" data-i18n="how.kicker">Clear &amp; Risk-Free</span>
+            <h2 class="section-title title-light" data-i18n="how.title">How working with me works.</h2>
+          </div>
+          <p class="section-desc desc-light" data-i18n="how.desc">
+            Designed for peace of mind when hiring someone across a 12-hour time zone gap.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">01</span>
+            <h3 data-i18n="how.s1Title">Send the link or task</h3>
+            <p data-i18n="how.s1Desc">Paste a Tokopedia/Shopee URL, a Google Maps pin, or describe what you need checked or bought in Indonesia. No commitment yet.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">02</span>
+            <h3 data-i18n="how.s2Title">Approve your USD quote</h3>
+            <p data-i18n="how.s2Desc">Within 2–12 hours, you receive an itemized quote in US dollars covering exact item price, service fee, travel (if any), and shipping.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">03</span>
+            <h3 data-i18n="how.s3Title">Pay safely in USD</h3>
+            <p data-i18n="how.s3Desc">Pay via Wise, PayPal (Goods &amp; Services available), or debit/credit card invoice. For large orders, we split payment into milestones.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">04</span>
+            <h3 data-i18n="how.s4Title">Live proof &amp; delivery</h3>
+            <p data-i18n="how.s4Desc">Watch on video or get timestamped photos, original receipts, and a tracked DHL/FedEx airway bill straight to your US address.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Trust Section & Case Studies -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-photo-wrap">
+            <img src="assets/helper-portrait.svg" alt="Portrait of your friendly local Indonesian representative at a sunlit café" loading="lazy" />
+            <div class="about-badge-card">
+              <div class="rating-stars" aria-label="5 out of 5 trust rating">★★★★★</div>
+              <div class="about-badge-line" data-i18n="about.badgeLine">Bilingual · English &amp; Bahasa Indonesia</div>
+              <div class="about-badge-sub" id="helper-location-line">Based in Jakarta, Indonesia (WIB / UTC+7)</div>
+            </div>
+          </div>
+
+          <div class="about-copy">
+            <span class="section-kicker" data-i18n="about.kicker">Meet Your Local Contact</span>
+            <h2 class="section-title" id="helper-headline" data-i18n="about.title">Real human reliability — not an anonymous warehouse.</h2>
+            <p data-i18n="about.p1">
+              Hi! I'm <strong id="helper-name-inline">Raka</strong>, your personal fixer and shopper based in Indonesia. I started this service to help Americans bridge the gap — whether you're buying something uniquely Indonesian, scoping out a Bali stay, or checking on business and family tasks from afar.
+            </p>
+            <p data-i18n="about.p2">
+              You deal directly with me from first message to final delivery photo. Every Rupiah is photographed on the receipt, every item is checked before it leaves my hands, and if something looks sketchy or overpriced, I'll tell you honestly before you spend a dollar.
+            </p>
+
+            <div class="stat-row">
+              <div class="stat-box">
+                <strong data-i18n="about.stat1Val">2 hrs</strong>
+                <span data-i18n="about.stat1Lbl">Avg. reply time</span>
+              </div>
+              <div class="stat-box">
+                <strong data-i18n="about.stat2Val">100%</strong>
+                <span data-i18n="about.stat2Lbl">Receipt transparency</span>
+              </div>
+              <div class="stat-box">
+                <strong data-i18n="about.stat3Val">USD</strong>
+                <span data-i18n="about.stat3Lbl">Wise · PayPal · Card</span>
+              </div>
+            </div>
+
+            <div class="about-actions">
+              <a class="btn btn-primary" id="about-whatsapp-btn" href="#request" target="_blank" rel="noopener">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                <span data-i18n="about.waCta">Chat on WhatsApp</span>
+              </a>
+              <button type="button" class="btn btn-secondary" data-open-request="Intro Video Call (15 min)" data-i18n="about.callCta">Schedule a Free 10-Min Intro</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Example Missions -->
+        <div class="missions-block">
+          <div class="missions-head">
+            <h3 data-i18n="missions.title">Example requests I handle every week</h3>
+            <span class="missions-note" data-i18n="missions.note">Sample workflows · Click to request something similar</span>
+          </div>
+          <div class="missions-grid">
+            <button type="button" class="mission-card" data-open-request="Personal Shopping &amp; Proxy" data-note="Sourcing artisanal Indonesian coffee / snacks / batik to ship to US">
+              <span class="mission-route">Jakarta → Austin, TX</span>
+              <h4 data-i18n="m1.title">Multi-store Tokopedia bundle &amp; DHL box</h4>
+              <p data-i18n="m1.desc">Purchased 6 items from 4 different sellers, consolidated into one 2 kg cushioned box, shipped in 5 business days.</p>
+              <span class="mission-meta" data-i18n="m1.meta">Fee: $25 + $20 consolidation</span>
+            </button>
+            <button type="button" class="mission-card" data-open-request="On-Site Visit &amp; Inspection" data-city="Bali (Ubud / Canggu / Seminyak)" data-note="Pre-lease villa walk-through with live video &amp; neighborhood check">
+              <span class="mission-route">Canggu, Bali → San Diego, CA</span>
+              <h4 data-i18n="m2.title">Pre-lease villa inspection &amp; Wi-Fi check</h4>
+              <p data-i18n="m2.desc">Filmed unedited 4K tour, checked construction noise next door, ran live internet speed test, saved client from a bad lease.</p>
+              <span class="mission-meta" data-i18n="m2.meta">Fee: $55 visit + travel</span>
+            </button>
+            <button type="button" class="mission-card" data-open-request="Local Errands &amp; Gifts" data-city="Yogyakarta &amp; Central Java" data-note="Local gift delivery or bespoke craft verification">
+              <span class="mission-route">Bandung → Brooklyn, NY</span>
+              <h4 data-i18n="m3.title">Custom leather jacket &amp; workshop visit</h4>
+              <p data-i18n="m3.desc">Visited artisan workshop on live Zoom to confirm stitching, leather grade, and custom measurements before balance payment.</p>
+              <span class="mission-meta" data-i18n="m3.meta">Fee: $45/hr live video tour</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-sand" id="faq">
+      <div class="container faq-layout">
+        <div class="faq-intro">
+          <span class="section-kicker" data-i18n="faq.kicker">Questions &amp; Policies</span>
+          <h2 class="section-title" data-i18n="faq.title">Frequently asked questions.</h2>
+          <p data-i18n="faq.desc">Straight answers about USD payments, customs, trust, and what can or cannot be shipped to the United States.</p>
+          <button type="button" class="btn btn-secondary" data-open-request="Question Before Booking" data-i18n="faq.cta">Ask a Different Question</button>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <details class="faq-item" open>
+            <summary data-i18n="faq1.q">How do I pay you in US Dollars?</summary>
+            <p data-i18n="faq1.a">You can pay in USD via <strong>Wise</strong> (lowest fees &amp; instant), <strong>PayPal</strong> (including buyer-protected Goods &amp; Services), or a <strong>debit/credit card invoice</strong>. You never need to open an Indonesian bank account or deal with Rupiah wire transfers.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq2.q">How do I know the item price wasn't marked up?</summary>
+            <p data-i18n="faq2.a">For every purchase, I send you a screenshot of the exact Tokopedia/Shopee checkout screen or the physical paper receipt in Indonesian Rupiah. We convert using the agreed daily mid-market rate, and my service fee is listed on its own transparent line.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq3.q">What about US customs duties and prohibited items?</summary>
+            <p data-i18n="faq3.a">I accurately declare contents on all DHL/FedEx/EMS customs forms. Any applicable US import duties or brokerage fees are billed by the carrier to the recipient upon arrival. I cannot ship illegal goods, counterfeit items, lithium batteries without proper hazmat approval, fresh produce, or regulated wildlife/animal products.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq4.q">What happens if an item is out of stock or arrives damaged from the local seller?</summary>
+            <p data-i18n="faq4.a">I inspect every parcel on camera when it arrives at my Jakarta hub — before international shipping. If a local seller sends the wrong color, size, or a defective item, I handle the return/exchange inside Indonesia for you or refund the unspent item amount in full.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq5.q">Can we hop on a quick video call before I send money?</summary>
+            <p data-i18n="faq5.a">Absolutely. A quick 10-minute Zoom or WhatsApp video chat is free so you can meet me face-to-face, confirm your request details, and verify everything feels comfortable before placing an order.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq6.q">How do we handle the time difference (US ↔ Indonesia)?</summary>
+            <p data-i18n="faq6.a">Western Indonesia (WIB) is 12 hours ahead of US Eastern Time (11 hrs during Daylight Saving) and 15 hours ahead of Pacific Time. Morning in Jakarta is evening on the East Coast — ideal for live video shopping calls around 7–10 PM EST.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA Band -->
+    <section class="cta-band">
+      <div class="container cta-band-inner">
+        <div>
+          <h2 data-i18n="cta.title">Ready to get something done in Indonesia?</h2>
+          <p data-i18n="cta.desc">Send a link, a city, or a quick idea. I'll reply with a clear, no-pressure USD quote.</p>
+        </div>
+        <div class="cta-band-actions">
+          <button type="button" class="btn btn-light btn-lg" data-open-request="General Request" data-i18n="cta.primary">Start a Request</button>
+          <a href="#estimator" class="btn btn-outline-light btn-lg" data-i18n="cta.secondary">Open Cost Estimator</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 32 32" fill="none">
+              <rect width="32" height="32" rx="8" fill="#1F4E3D"/>
+              <rect x="8" y="9" width="3.2" height="14" rx="1" fill="#FAF8F4"/>
+              <path d="M14 9H19.2C21.6 9 23.6 10.95 23.6 13.4C23.6 15.85 21.6 17.8 19.2 17.8H17.2V23H14V9ZM17.2 14.9H19C19.8 14.9 20.4 14.25 20.4 13.4C20.4 12.55 19.8 11.9 19 11.9H17.2V14.9Z" fill="#FAF8F4"/>
+              <circle cx="23.5" cy="21.5" r="2.5" fill="#B85D3B"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">IndoPick Service</span>
+            <span class="brand-sub" data-i18n="brand.sub">Indonesia → USA</span>
+          </span>
+        </div>
+        <p class="footer-tagline" data-i18n="footer.tagline">
+          Independent personal shopping, on-site visits, and local concierge services across Indonesia — priced simply in US Dollars.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer.servicesTitle">Services</h4>
+        <a href="#services" data-i18n="srv1.title">Personal Shopping &amp; Proxy</a>
+        <a href="#services" data-i18n="srv2.title">Live Video Shopping Tour</a>
+        <a href="#services" data-i18n="srv3.title">On-Site Visit &amp; Inspection</a>
+        <a href="#services" data-i18n="srv5.title">Consolidation &amp; US Shipping</a>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer.paymentsTitle">Accepted Payments</h4>
+        <span>Wise (USD)</span>
+        <span>PayPal (USD)</span>
+        <span>US Debit / Credit Card Invoice</span>
+        <span>Bank Wire / Swift</span>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer.contactTitle">Direct Contact</h4>
+        <a id="footer-email" href="mailto:hello@indopickservice.example">hello@indopickservice.example</a>
+        <a id="footer-wa" href="#" target="_blank" rel="noopener">WhatsApp Direct</a>
+        <span id="footer-hours" data-i18n="footer.hours">Daily · 08:00–22:00 WIB</span>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="year-now">2026</span> <span id="footer-brand-name">IndoPick Service</span>. All rights reserved.</span>
+      <span class="footer-owner-tip" data-i18n="footer.ownerTip">Independent personal shopping &amp; local concierge service · Indonesia to USA.</span>
+    </div>
+  </footer>
+
+  <!-- Request / Booking Modal Drawer -->
+  <div class="drawer-backdrop" id="request-backdrop" hidden></div>
+  <aside class="request-drawer" id="request-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
+    <div class="drawer-header">
+      <div>
+        <span class="section-kicker" data-i18n="modal.kicker">No Commitment Quote</span>
+        <h2 id="drawer-title" data-i18n="modal.title">Submit a Request</h2>
+      </div>
+      <button type="button" class="close-btn" id="close-request-btn" aria-label="Close request panel">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+
+    <div class="drawer-body" id="request-form-view">
+      <div class="attached-quote" id="attached-quote" hidden>
+        <div class="attached-quote-head">
+          <strong data-i18n="modal.quoteAttached">Estimator Quote Attached</strong>
+          <button type="button" class="remove-quote-btn" id="remove-quote-btn" data-i18n="modal.remove">Remove</button>
+        </div>
+        <div id="attached-quote-text" class="attached-quote-text"></div>
+      </div>
+
+      <form id="request-form" class="request-form" novalidate>
+        <div class="form-row-2">
+          <div class="field-group">
+            <label for="req-name"><span data-i18n="modal.name">Your Name</span> *</label>
+            <input type="text" id="req-name" required placeholder="Alex Morgan" />
+          </div>
+          <div class="field-group">
+            <label for="req-email"><span data-i18n="modal.email">Email</span> *</label>
+            <input type="email" id="req-email" required placeholder="alex@example.com" />
+          </div>
+        </div>
+
+        <div class="form-row-2">
+          <div class="field-group">
+            <label for="req-us-location" data-i18n="modal.usLoc">Your US City / State</label>
+            <input type="text" id="req-us-location" placeholder="Austin, TX" />
+          </div>
+          <div class="field-group">
+            <label for="req-id-city" data-i18n="modal.idCity">Indonesia Location</label>
+            <input type="text" id="req-id-city" value="Jakarta &amp; Jabodetabek" placeholder="Jakarta, Bali, Bandung…" />
+          </div>
+        </div>
+
+        <div class="form-row-2">
+          <div class="field-group">
+            <label for="req-service" data-i18n="modal.service">Service Type</label>
+            <select id="req-service">
+              <option value="Personal Shopping &amp; Proxy">Personal Shopping &amp; Proxy ($25+)</option>
+              <option value="Live Video Market Tour">Live Video Market Tour ($45/hr)</option>
+              <option value="On-Site Visit &amp; Inspection">On-Site Visit &amp; Inspection ($55+)</option>
+              <option value="Local Errands &amp; Gifts">Local Errands &amp; Gifts ($35+)</option>
+              <option value="Consolidation &amp; US Shipping">Consolidation &amp; US Shipping ($20/box)</option>
+              <option value="Full-Day Field Assignment">Full-Day Field Assignment ($160/day)</option>
+              <option value="Intro Video Call (15 min)">Free 10-Min Intro Call</option>
+              <option value="General Request">Other / Custom Request</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="req-pay" data-i18n="modal.payPref">Preferred USD Payment</label>
+            <select id="req-pay">
+              <option value="Wise (USD)">Wise (lowest fee)</option>
+              <option value="PayPal (USD)">PayPal (Goods &amp; Services)</option>
+              <option value="Debit / Credit Card Invoice">US Card Invoice</option>
+              <option value="Not sure yet">Not sure yet</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="req-details"><span data-i18n="modal.details">Product Links, Address, or Task Details</span> *</label>
+          <textarea id="req-details" rows="4" required placeholder="Paste Tokopedia/Shopee links, quantity/size, or describe the place you'd like me to visit in Indonesia…"></textarea>
+        </div>
+
+        <div class="form-row-2">
+          <div class="field-group">
+            <label for="req-budget" data-i18n="modal.budget">Target Budget (USD, optional)</label>
+            <input type="text" id="req-budget" placeholder="e.g., $150" />
+          </div>
+          <div class="field-group">
+            <label for="req-contact-pref" data-i18n="modal.contactPref">Reply via</label>
+            <select id="req-contact-pref">
+              <option value="WhatsApp">WhatsApp</option>
+              <option value="Email">Email</option>
+              <option value="Zoom / Video Call">Zoom / Video Call</option>
+            </select>
+          </div>
+        </div>
+
+        <p class="form-error" id="form-error" hidden></p>
+
+        <button type="submit" class="btn btn-primary btn-block btn-lg" data-i18n="modal.submit">Create Request &amp; Get Quote Options</button>
+      </form>
+    </div>
+
+    <!-- Confirmation View -->
+    <div class="drawer-body" id="request-success-view" hidden>
+      <div class="success-banner">
+        <div class="success-icon" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <h3 data-i18n="modal.successTitle">Request Ticket Ready!</h3>
+        <p data-i18n="modal.successDesc">Your summary is saved locally. Send it directly to WhatsApp or Email in one click so I can reply with your exact USD quote.</p>
+      </div>
+
+      <div class="ticket-box">
+        <div class="ticket-box-head">
+          <span id="ticket-id-display">IP-1042</span>
+          <span class="ticket-status" data-i18n="modal.ticketReady">Ready to send</span>
+        </div>
+        <pre id="ticket-summary-pre" class="ticket-pre"></pre>
+      </div>
+
+      <div class="success-actions">
+        <a id="send-wa-link" class="btn btn-primary btn-block" href="#" target="_blank" rel="noopener">
+          <span data-i18n="modal.sendWa">Send via WhatsApp</span>
+        </a>
+        <a id="send-email-link" class="btn btn-secondary btn-block" href="#">
+          <span data-i18n="modal.sendEmail">Send via Email</span>
+        </a>
+        <button type="button" class="btn btn-ghost btn-block" id="copy-ticket-btn" data-i18n="modal.copyBtn">Copy Request Summary</button>
+        <button type="button" class="btn btn-ghost btn-block" id="new-request-btn" data-i18n="modal.another">Create Another Request</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Saved Requests Drawer -->
+  <aside class="request-drawer" id="tickets-drawer" role="dialog" aria-modal="true" aria-labelledby="tickets-title" hidden>
+    <div class="drawer-header">
+      <div>
+        <span class="section-kicker" data-i18n="tickets.kicker">Local History</span>
+        <h2 id="tickets-title" data-i18n="tickets.title">Saved Requests</h2>
+      </div>
+      <button type="button" class="close-btn" id="close-tickets-btn" aria-label="Close saved requests">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <div id="tickets-list" class="tickets-list"></div>
+    </div>
+  </aside>
+
+  <!-- Floating WhatsApp Quick Action -->
+  <a href="#" id="floating-wa" class="floating-wa" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    <span data-i18n="wa.float">Ask on WhatsApp</span>
+  </a>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
