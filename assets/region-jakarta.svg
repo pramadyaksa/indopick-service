@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="jktSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6E6D0"/>
+      <stop offset="60%" stop-color="#ECCCA8"/>
+      <stop offset="100%" stop-color="#D9A87E"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#jktSky)"/>
+  <circle cx="620" cy="145" r="82" fill="#E07D4B" opacity="0.82"/>
+
+  <!-- Modern Jakarta skyline -->
+  <g fill="#2C4F43" opacity="0.55">
+    <rect x="90" y="160" width="54" height="240" rx="4"/>
+    <rect x="160" y="110" width="68" height="290" rx="4"/>
+    <polygon points="160,110 228,110 194,76"/>
+    <rect x="242" y="190" width="58" height="210" rx="4"/>
+    <rect x="318" y="135" width="76" height="265" rx="4"/>
+    <rect x="412" y="175" width="48" height="225" rx="4"/>
+    <rect x="480" y="102" width="64" height="298" rx="4"/>
+    <rect x="560" y="185" width="72" height="215" rx="4"/>
+    <rect x="650" y="140" width="60" height="260" rx="4"/>
+  </g>
+
+  <!-- Subtle sunlit tower windows -->
+  <g fill="#FBEBD3" opacity="0.55">
+    <rect x="176" y="132" width="12" height="18" rx="2"/>
+    <rect x="198" y="132" width="12" height="18" rx="2"/>
+    <rect x="176" y="162" width="12" height="18" rx="2"/>
+    <rect x="198" y="162" width="12" height="18" rx="2"/>
+    <rect x="336" y="158" width="16" height="20" rx="2"/>
+    <rect x="360" y="158" width="16" height="20" rx="2"/>
+    <rect x="496" y="128" width="12" height="22" rx="2"/>
+    <rect x="516" y="128" width="12" height="22" rx="2"/>
+  </g>
+
+  <!-- Monas silhouette focal accent -->
+  <g transform="translate(390, 96)">
+    <polygon points="0,0 10,12 10,150 22,190 -18,190 -6,150 -6,12" fill="#1F4E3D"/>
+    <ellipse cx="2" cy="0" rx="6" ry="12" fill="#C29B48"/>
+  </g>
+
+  <!-- Warm Kemang/Senopati Foreground Boulevard -->
+  <path d="M0 365 Q250 340 480 375 T800 355 V500 H0 Z" fill="#1F4E3D"/>
+  <path d="M0 420 Q280 390 540 430 T800 405 V500 H0 Z" fill="#163A2D"/>
+
+  <!-- Tropical street trees -->
+  <circle cx="80" cy="360" r="68" fill="#2A614C"/>
+  <circle cx="710" cy="348" r="78" fill="#2A614C"/>
+  <circle cx="760" cy="388" r="56" fill="#173A2D"/>
+  <rect x="42" y="34" width="144" height="32" rx="16" fill="#FAF8F4" opacity="0.92"/>
+  <text x="114" y="55" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#1F4E3D">JAKARTA · WIB</text>
+</svg>
