@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5EDE1"/>
+      <stop offset="100%" stop-color="#E7DAC6"/>
+    </linearGradient>
+    <pattern id="weave" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 12H24M12 0V24" stroke="#B88B36" stroke-opacity="0.12" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#weave)"/>
+
+  <!-- Warm sunlit window beam -->
+  <polygon points="0,0 440,0 640,500 0,500" fill="#FFFFFF" opacity="0.28"/>
+
+  <!-- Folded Indigo & Terracotta Batik Fabric -->
+  <g transform="translate(80, 120)">
+    <rect x="10" y="16" width="210" height="250" rx="14" fill="#1C1B18" opacity="0.1"/>
+    <rect width="210" height="250" rx="14" fill="#1F4E3D"/>
+    <path d="M0 55 Q52 25 105 55 T210 55" stroke="#FAF8F4" stroke-opacity="0.22" stroke-width="2" fill="none"/>
+    <path d="M0 105 Q52 75 105 105 T210 105" stroke="#FAF8F4" stroke-opacity="0.22" stroke-width="2" fill="none"/>
+    <path d="M0 155 Q52 125 105 155 T210 155" stroke="#FAF8F4" stroke-opacity="0.22" stroke-width="2" fill="none"/>
+    <path d="M0 205 Q52 175 105 205 T210 205" stroke="#FAF8F4" stroke-opacity="0.22" stroke-width="2" fill="none"/>
+    <circle cx="52" cy="80" r="9" fill="#E2A184" opacity="0.8"/>
+    <circle cx="158" cy="130" r="9" fill="#E2A184" opacity="0.8"/>
+    <circle cx="52" cy="180" r="9" fill="#E2A184" opacity="0.8"/>
+    <rect x="18" y="210" width="174" height="22" rx="4" fill="#B85D3B" opacity="0.85"/>
+  </g>
+
+  <!-- Specialty Indonesian Coffee Pouch -->
+  <g transform="translate(260, 88)">
+    <rect x="12" y="18" width="170" height="260" rx="12" fill="#1C1B18" opacity="0.1"/>
+    <path d="M12 0 H158 L172 52 V260 H0 V52 Z" fill="#FAF8F4"/>
+    <rect x="0" y="0" width="172" height="14" rx="4" fill="#E4DDD0"/>
+    <rect x="22" y="88" width="128" height="106" rx="10" fill="#1F4E3D"/>
+    <circle cx="86" cy="128" r="22" fill="#E29A63"/>
+    <path d="M78 128c4-10 12-10 16 0" stroke="#1F4E3D" stroke-width="2.5" fill="none"/>
+    <text x="86" y="172" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="14" fill="#FAF8F4">JAVA &amp; GAYO</text>
+    <rect x="44" y="212" width="84" height="6" rx="3" fill="#B85D3B"/>
+    <rect x="58" y="226" width="56" height="4" rx="2" fill="#CFC5B3"/>
+  </g>
+
+  <!-- Packed Export Shipping Box -->
+  <g transform="translate(465, 132)">
+    <rect x="12" y="20" width="250" height="220" rx="10" fill="#1C1B18" opacity="0.12"/>
+    <polygon points="0,36 220,36 254,0 34,0" fill="#EAD0AC"/>
+    <rect x="0" y="36" width="220" height="196" rx="6" fill="#CFA372"/>
+    <polygon points="220,36 254,0 254,196 220,232" fill="#B28454"/>
+    <rect x="92" y="36" width="36" height="196" fill="#FAF8F4" opacity="0.5"/>
+    <rect x="20" y="76" width="102" height="72" rx="6" fill="#FAF8F4"/>
+    <text x="32" y="100" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="10" font-weight="700" fill="#1F4E3D">DHL EXPRESS</text>
+    <text x="32" y="114" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="9" fill="#5E5A51">JKT → USA</text>
+    <path d="M32 126v12M36 126v12M41 126v12M44 126v12M49 126v12M54 126v12M59 126v12M65 126v12M71 126v12M76 126v12M82 126v12" stroke="#1C1B18" stroke-width="2"/>
+    <!-- Fragile badge -->
+    <circle cx="176" cy="184" r="24" fill="#B85D3B"/>
+    <text x="176" y="188" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="9" font-weight="700" fill="#FAF8F4">CHECKED</text>
+  </g>
+</svg>
